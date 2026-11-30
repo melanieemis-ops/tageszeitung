@@ -1,0 +1,165 @@
+@view-transition {
+  navigation: auto;
+}
+
+:root, .folio-stage {
+  --folio-origin: 0%;
+  --folio-angle: -180deg;
+  --folio-tilt: -1.5deg;
+  --folio-light: 90deg;
+  --folio-depth: max(1800px, 265vw);
+  --folio-duration: 700ms;
+  --folio-glare: linear-gradient(var(--folio-light),
+    rgb(62 45 24 / .34), transparent 10%, transparent 51%,
+    rgb(172 153 122 / .19) 72%, rgb(255 255 248 / .47) 88%, rgb(82 62 34 / .21));
+}
+
+html:has(body[data-page="1"]) {
+  --folio-origin: 100%;
+  --folio-angle: 180deg;
+  --folio-tilt: 1.5deg;
+  --folio-light: 270deg;
+}
+
+.folio-stage[data-turn="prev"] {
+  --folio-origin: 100%;
+  --folio-angle: 180deg;
+  --folio-tilt: 1.5deg;
+  --folio-light: 270deg;
+}
+
+.folio-stage[data-turn="next"] {
+  --folio-origin: 0%;
+  --folio-angle: -180deg;
+  --folio-tilt: -1.5deg;
+  --folio-light: 90deg;
+}
+
+/* The paper lifts at its free edge and then pivots around the spine. */
+@keyframes folio-turn {
+  0% { transform: perspective(var(--folio-depth)) rotateY(0deg) skewY(0deg); }
+  23% { transform: perspective(var(--folio-depth)) rotateY(calc(var(--folio-angle) * .08)) skewY(calc(var(--folio-tilt) * .5)); }
+  64% { transform: perspective(var(--folio-depth)) rotateY(calc(var(--folio-angle) * .40)) skewY(var(--folio-tilt)); }
+  100% { transform: perspective(var(--folio-depth)) rotateY(var(--folio-angle)) skewY(0deg); }
+}
+
+@keyframes folio-gloss {
+  0%, 100% { opacity: 0; }
+  24% { opacity: .6; }
+  55%, 74% { opacity: 1; }
+}
+
+@keyframes folio-cast {
+  0% { opacity: .24; }
+  46% { opacity: .18; }
+  100% { opacity: 0; }
+}
+
+@keyframes folio-reveal {
+  from { filter: brightness(.84); }
+  to { filter: brightness(1); }
+}
+
+/* This transparent surface supplies a moving highlight in a native page snapshot. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  body[data-page]::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    view-transition-name: newspaper-fold;
+  }
+
+  ::view-transition { overflow: hidden; }
+  ::view-transition-group(root), ::view-transition-group(newspaper-fold) {
+    animation: none;
+  }
+
+  ::view-transition-image-pair(root), ::view-transition-image-pair(newspaper-fold) {
+    isolation: isolate;
+  }
+
+  ::view-transition-new(root) {
+    z-index: 0;
+    animation: folio-reveal var(--folio-duration) ease-out both;
+    mix-blend-mode: normal;
+  }
+
+  ::view-transition-old(root), ::view-transition-old(newspaper-fold) {
+    z-index: 1;
+    transform-origin: var(--folio-origin) 50%;
+    backface-visibility: hidden;
+    mix-blend-mode: normal;
+    animation: folio-turn var(--folio-duration) cubic-bezier(.45,.04,.29,1) both;
+  }
+
+  ::view-transition-old(root) {
+    box-shadow: 0 0 clamp(12px, 2.2vw, 48px) rgb(46 36 22 / .38);
+  }
+
+  ::view-transition-old(newspaper-fold) {
+    background: var(--folio-glare);
+    animation: folio-turn var(--folio-duration) cubic-bezier(.45,.04,.29,1) both,
+               folio-gloss var(--folio-duration) ease both;
+  }
+
+  ::view-transition-new(newspaper-fold) { display: none; }
+}
+
+/* Other browsers turn the same visible section over a temporary destination preview. */
+.folio-stage {
+  position: fixed;
+  z-index: 2147483646;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--paper, #f8f6ef);
+  pointer-events: none;
+}
+
+.folio-under, .folio-under iframe, .folio-sheet, .folio-sheet::after, .folio-under::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.folio-under iframe { display: block; border: 0; background: var(--paper, #f8f6ef); }
+.folio-sheet {
+  overflow: hidden;
+  transform-origin: var(--folio-origin) 50%;
+  backface-visibility: hidden;
+  background: var(--paper, #f8f6ef);
+  box-shadow: 0 0 clamp(12px, 2.2vw, 48px) rgb(46 36 22 / .38);
+}
+
+.folio-viewport {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overflow-anchor: none;
+}
+
+.folio-sheet::after, .folio-under::after { content: ''; opacity: 0; }
+.folio-sheet::after { background: var(--folio-glare); }
+.folio-running .folio-under::after {
+  background: linear-gradient(var(--folio-light), #30271d, transparent 86%);
+  animation: folio-cast var(--folio-duration) ease-out both;
+}
+.folio-running .folio-sheet { animation: folio-turn var(--folio-duration) cubic-bezier(.45,.04,.29,1) both; }
+.folio-running .folio-sheet::after { animation: folio-gloss var(--folio-duration) ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) {
+    animation-duration: 0s !important;
+  }
+  .folio-stage { display: none; }
+}
+
+@media print {
+  body[data-page]::after, .folio-stage { display: none !important; }
+}
