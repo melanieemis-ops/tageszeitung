@@ -14,7 +14,7 @@
     rgb(172 153 122 / .19) 72%, rgb(255 255 248 / .47) 88%, rgb(82 62 34 / .21));
 }
 
-html:has(body[data-page="1"]) {
+html[data-arrival="prev"], html:not([data-arrival]):has(body[data-page="1"]) {
   --folio-origin: 100%;
   --folio-angle: 180deg;
   --folio-tilt: 1.5deg;

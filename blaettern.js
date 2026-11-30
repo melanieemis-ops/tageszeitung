@@ -3,6 +3,14 @@
   const nativeTurns = window.self === window.top && location.protocol !== "file:" && "CSSViewTransitionRule" in window;
   const linkSelector = 'a[data-turn="next"][href], a[data-turn="prev"][href]';
   const interactive = 'a, button, input, select, textarea, label, summary, video, audio, [tabindex], [contenteditable]:not([contenteditable="false"]), [role="slider"], [role="button"], [role="tab"], [role="link"], [role="textbox"]';
+  window.addEventListener("pagereveal", (event) => {
+    const previousUrl = event.activation?.from?.url || window.navigation?.activation?.from?.url;
+    if (!previousUrl) return;
+    const previousName = new URL(previousUrl).pathname.split("/").pop();
+    const positions = { "": 1, "index.html": 1, "trier.html": 1, "jerusalem.html": 2, "afghanistan.html": 3 };
+    const previous = positions[previousName];
+    if (previous) document.documentElement.dataset.arrival = Number(document.body?.dataset.page) < previous ? "prev" : "next";
+  });
   let cancelTurn = null;
   let touch = null;
 
@@ -12,7 +20,7 @@
   }
 
   function paperLink(direction) {
-    return document.querySelector('a[data-turn="' + direction + '"][href]');
+    return document.querySelector('.folio-bar a[data-turn="' + direction + '"][href]');
   }
 
   function hasSelection() {
