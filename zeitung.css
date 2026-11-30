@@ -386,9 +386,9 @@ footer { border-top: 3px double var(--ink); }
 }
 
 @media screen and (max-width: 36rem) {
-  body[data-page="2"] .folio-bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: .35rem; }
-  body[data-page="2"] .folio-link.next { justify-self: end; }
-  body[data-page="2"] .folio-destination { display: none; }
-  body[data-page="2"] .folio-link { font-size: .78rem; }
+  body:has(.folio-bar .prev):has(.folio-bar .next) .folio-bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: .35rem; }
+  body:has(.folio-bar .prev):has(.folio-bar .next) .folio-link.next { justify-self: end; }
+  body:has(.folio-bar .prev):has(.folio-bar .next) .folio-destination { display: none; }
+  body:has(.folio-bar .prev):has(.folio-bar .next) .folio-link { font-size: .78rem; }
 }
 .folio-end .folio-promo + .folio-promo { border-top: 1px solid var(--light-rule); }
