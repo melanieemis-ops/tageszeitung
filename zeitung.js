@@ -28,13 +28,25 @@
     if (!tools) return;
 
     const bookmark = document.getElementById("bookmark");
-    const key = "tageszeitung:gemerkt:" + location.pathname + ":" + document.querySelector("h1").textContent.trim();
+    const headline = document.querySelector("h1").textContent.trim();
+    const articlePath = new URL(document.querySelector('link[rel="canonical"]')?.href || location.href).pathname;
+    const bookmarkKey = (path) => "tageszeitung:gemerkt:" + path + ":" + headline;
+    const key = bookmarkKey(articlePath);
     function showBookmark(saved) {
       bookmark.setAttribute("aria-pressed", String(saved));
       bookmark.querySelector("[data-label]").textContent = saved ? "Gemerkt" : "Merken";
     }
     let saved = false;
     try {
+      // Older copies of the front page saved bookmarks under "/" or "index.html".
+      const directory = new URL(".", location.href).pathname;
+      for (const oldPath of [directory, directory + "index.html"]) {
+        const oldKey = bookmarkKey(oldPath);
+        if (oldKey !== key && localStorage.getItem(oldKey) === "1") {
+          localStorage.setItem(key, "1");
+          localStorage.removeItem(oldKey);
+        }
+      }
       saved = localStorage.getItem(key) === "1";
     } catch {
       // The button still works for this visit when storage is unavailable.
