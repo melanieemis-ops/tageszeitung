@@ -401,7 +401,9 @@ footer { border-top: 3px double var(--ink); }
     padding-right: env(safe-area-inset-right, 0px);
   }
 }
-@media screen and (max-width: 36rem), screen and (display-mode: standalone) {
+@media screen and (max-width: 36rem),
+       screen and (orientation: landscape) and (pointer: coarse) and (max-height: 36rem),
+       screen and (display-mode: standalone) {
   body { padding-bottom: calc(4rem + env(safe-area-inset-bottom, 0px)); }
   html { scroll-padding-bottom: calc(4rem + env(safe-area-inset-bottom, 0px)); }
   header.wrap nav.folio-bar {
