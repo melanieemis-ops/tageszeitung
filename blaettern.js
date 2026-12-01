@@ -7,7 +7,7 @@
     const previousUrl = event.activation?.from?.url || window.navigation?.activation?.from?.url;
     if (!previousUrl) return;
     const previousName = new URL(previousUrl).pathname.split("/").pop();
-    const positions = { "": 1, "index.html": 1, "wittig.html": 1, "trier.html": 2, "jerusalem.html": 3, "afghanistan.html": 4 };
+    const positions = { "": 1, "index.html": 1, "erdbeben-cyberangriffe-verschluesselung.html": 1, "wittig.html": 2, "trier.html": 3, "jerusalem.html": 4, "afghanistan.html": 5 };
     const previous = positions[previousName];
     if (previous) document.documentElement.dataset.arrival = Number(document.body?.dataset.page) < previous ? "prev" : "next";
   });
