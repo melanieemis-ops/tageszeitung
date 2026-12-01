@@ -1,0 +1,324 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "56";
+	"objects" = {
+		"49DAB5697B6433548A8DCB4B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Tageszeitung.swift";
+			"sourceTree" = "<group>";
+		};
+		"3685E330EC5277A9DD5661C6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "Assets.xcassets";
+			"sourceTree" = "<group>";
+		};
+		"41DABAE7B9269B285D97D343" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.json";
+			"path" = "artikel.json";
+			"sourceTree" = "<group>";
+		};
+		"96ED5C5789B174A01557791C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xml";
+			"path" = "PrivacyInfo.xcprivacy";
+			"sourceTree" = "<group>";
+		};
+		"7446371B8EE948A184220E54" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "96ED5C5789B174A01557791C";
+		};
+		"8D63F56C1A04DEFA45983528" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3685E330EC5277A9DD5661C6";
+		};
+		"3E16818134B944C64005B300" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "41DABAE7B9269B285D97D343";
+		};
+		"F6013A00B362253C64368D6E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.html";
+			"path" = "index.html";
+			"sourceTree" = "<group>";
+		};
+		"1692164F08988CDC9E9335F4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F6013A00B362253C64368D6E";
+		};
+		"EE7281346C2AF530407A34AC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.html";
+			"path" = "wittig.html";
+			"sourceTree" = "<group>";
+		};
+		"9DC359378B45E4CF01518840" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "EE7281346C2AF530407A34AC";
+		};
+		"F194A0F474544EDF12F385B6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.html";
+			"path" = "trier.html";
+			"sourceTree" = "<group>";
+		};
+		"6C57C865B35CCA6DE79FE8FD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F194A0F474544EDF12F385B6";
+		};
+		"9A0A8ACABE1237EF2DC2E643" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.html";
+			"path" = "jerusalem.html";
+			"sourceTree" = "<group>";
+		};
+		"04516616E67422C49A53666C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9A0A8ACABE1237EF2DC2E643";
+		};
+		"FA2F752DD13DD28974FA030A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.html";
+			"path" = "afghanistan.html";
+			"sourceTree" = "<group>";
+		};
+		"948F4A1E13572ACF30AE3353" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FA2F752DD13DD28974FA030A";
+		};
+		"2C547142CAFB47CB53E70EA4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.javascript";
+			"path" = "zeitung.js";
+			"sourceTree" = "<group>";
+		};
+		"4B61F29539BDC4CECA872E97" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2C547142CAFB47CB53E70EA4";
+		};
+		"1EF49BD3B7B2814B4BF838F7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.javascript";
+			"path" = "blaettern.js";
+			"sourceTree" = "<group>";
+		};
+		"FEC606F28044AC28D7A44515" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1EF49BD3B7B2814B4BF838F7";
+		};
+		"15549FA2FAD94921202E89A2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.css";
+			"path" = "zeitung.css";
+			"sourceTree" = "<group>";
+		};
+		"2EB246B9C3A05D09FD424086" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "15549FA2FAD94921202E89A2";
+		};
+		"344525DEDBACFEB8DA8860A8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.css";
+			"path" = "blaettern.css";
+			"sourceTree" = "<group>";
+		};
+		"CE84B386D60A64B2EB148F6D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "344525DEDBACFEB8DA8860A8";
+		};
+		"56CD6A08C718EBCACE63E592" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.json";
+			"path" = "manifest.webmanifest";
+			"sourceTree" = "<group>";
+		};
+		"39FE55318EA44C8B1A525879" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "56CD6A08C718EBCACE63E592";
+		};
+		"09C16C9A1A1B5EBBDFD9C0A9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder";
+			"path" = "bilder";
+			"sourceTree" = "<group>";
+		};
+		"CFD39F7D54940C56C3B803CA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "09C16C9A1A1B5EBBDFD9C0A9";
+		};
+		"7D1043473D55BFA90E8530D3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder";
+			"path" = "app";
+			"sourceTree" = "<group>";
+		};
+		"D3E168C470D8833AF6BA86F1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "7D1043473D55BFA90E8530D3";
+		};
+		"38A007151ABE87CC01A5B6E9" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "Tageszeitung.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"0F8D25735FF76A079D6C88C1" = {
+			"isa" = "PBXGroup";
+			"children" = ( "49DAB5697B6433548A8DCB4B", "3685E330EC5277A9DD5661C6", "41DABAE7B9269B285D97D343", "96ED5C5789B174A01557791C", );
+			"sourceTree" = "<group>";
+			"path" = "iOS";
+		};
+		"CA84D1343B96BAA8137C943E" = {
+			"isa" = "PBXGroup";
+			"children" = ( "F6013A00B362253C64368D6E", "EE7281346C2AF530407A34AC", "F194A0F474544EDF12F385B6", "9A0A8ACABE1237EF2DC2E643", "FA2F752DD13DD28974FA030A", "2C547142CAFB47CB53E70EA4", "1EF49BD3B7B2814B4BF838F7", "15549FA2FAD94921202E89A2", "344525DEDBACFEB8DA8860A8", "56CD6A08C718EBCACE63E592", "09C16C9A1A1B5EBBDFD9C0A9", "7D1043473D55BFA90E8530D3", );
+			"sourceTree" = "<group>";
+			"name" = "Zeitungsausgabe";
+		};
+		"FBDC4F23F93125BBEEAE800C" = {
+			"isa" = "PBXGroup";
+			"children" = ( "38A007151ABE87CC01A5B6E9", );
+			"sourceTree" = "<group>";
+			"name" = "Products";
+		};
+		"DC76E9F0C0006E8F919E0C51" = {
+			"isa" = "PBXGroup";
+			"children" = ( "0F8D25735FF76A079D6C88C1", "CA84D1343B96BAA8137C943E", "FBDC4F23F93125BBEEAE800C", );
+			"sourceTree" = "<group>";
+		};
+		"50AA97FDBAB1E88DD361D739" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "49DAB5697B6433548A8DCB4B";
+		};
+		"F27FEDE2220BCD326AEE3E86" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ( "50AA97FDBAB1E88DD361D739", );
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"7561BFB015D8F536760CB671" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ( );
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"DEE1EBCD105D3D47ADF43ABA" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ( "7446371B8EE948A184220E54", "8D63F56C1A04DEFA45983528", "3E16818134B944C64005B300", "1692164F08988CDC9E9335F4", "9DC359378B45E4CF01518840", "6C57C865B35CCA6DE79FE8FD", "04516616E67422C49A53666C", "948F4A1E13572ACF30AE3353", "4B61F29539BDC4CECA872E97", "FEC606F28044AC28D7A44515", "2EB246B9C3A05D09FD424086", "CE84B386D60A64B2EB148F6D", "39FE55318EA44C8B1A525879", "CFD39F7D54940C56C3B803CA", "D3E168C470D8833AF6BA86F1", );
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"89E1FD6268CC0F221A2BE178" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+			};
+			"name" = "Debug";
+		};
+		"E6DE6C99132752C914FEF632" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"862894B703A6DEDF96A9DD6C" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ( "89E1FD6268CC0F221A2BE178", "E6DE6C99132752C914FEF632", );
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"7082CC0B6FC1282FCEABD07A" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "Tageszeitung";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "de.melaniemisakian.tageszeitung";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Tageszeitung";
+				"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.news";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"LD_RUNPATH_SEARCH_PATHS" = ( "$(inherited)", "@executable_path/Frameworks", );
+			};
+			"name" = "Debug";
+		};
+		"639A7CA24D39909E713B47F7" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "Tageszeitung";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "de.melaniemisakian.tageszeitung";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Tageszeitung";
+				"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.news";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"LD_RUNPATH_SEARCH_PATHS" = ( "$(inherited)", "@executable_path/Frameworks", );
+			};
+			"name" = "Release";
+		};
+		"C57128001CE614BF8549D6BB" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ( "7082CC0B6FC1282FCEABD07A", "639A7CA24D39909E713B47F7", );
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"0E8A3AD980EC179856012B7E" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "C57128001CE614BF8549D6BB";
+			"buildPhases" = ( "F27FEDE2220BCD326AEE3E86", "7561BFB015D8F536760CB671", "DEE1EBCD105D3D47ADF43ABA", );
+			"buildRules" = ( );
+			"dependencies" = ( );
+			"name" = "Tageszeitung";
+			"productName" = "Tageszeitung";
+			"productReference" = "38A007151ABE87CC01A5B6E9";
+			"productType" = "com.apple.product-type.application";
+		};
+		"98F54143AB4E86B28C3AFEE0" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"LastUpgradeCheck" = "2600";
+			};
+			"buildConfigurationList" = "862894B703A6DEDF96A9DD6C";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "de";
+			"knownRegions" = ( "de", "Base", );
+			"mainGroup" = "DC76E9F0C0006E8F919E0C51";
+			"productRefGroup" = "FBDC4F23F93125BBEEAE800C";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = ( "0E8A3AD980EC179856012B7E", );
+		};
+	};
+	"rootObject" = "98F54143AB4E86B28C3AFEE0";
+}
